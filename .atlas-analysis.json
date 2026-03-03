@@ -1,0 +1,108 @@
+{
+  "projectType": "saas",
+  "projectName": "Pawboard",
+  "projectDescription": "A real-time collaborative ideation board with AI assistance where ideas land on their feet.",
+  "theme": "almond",
+  "primaryColor": "#fbbf24",
+  "lightColor": "#fef3c7",
+  "darkColor": "#f59e0b",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/collaborative-boards",
+              "features/idea-cards",
+              "features/ai-assistant",
+              "features/realtime-collaboration",
+              "features/comments-threads"
+            ]
+          },
+          {
+            "group": "Using Pawboard",
+            "pages": [
+              "guides/creating-sessions",
+              "guides/working-with-cards",
+              "guides/using-ai-tools",
+              "guides/collaboration",
+              "guides/session-management"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "account/authentication",
+              "account/my-sessions",
+              "account/session-expiration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "development/local-setup",
+              "development/environment-config",
+              "development/database-migrations"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/tech-stack",
+              "development/project-structure",
+              "development/realtime-architecture",
+              "development/ai-integration"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/code-style",
+              "development/git-workflow"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time collaborative ideation boards with live cursors and presence",
+    "Drag-and-drop idea cards with rich text editing",
+    "AI assistant with tools for clustering, summarization, and content generation",
+    "Comment threads on cards and canvas",
+    "Vector similarity search for finding related ideas",
+    "Session management with automatic expiration for unclaimed boards",
+    "Vote and react to ideas",
+    "Dark mode support"
+  ],
+  "publicApiSurface": [
+    "POST /api/chat - AI chat assistant",
+    "POST /api/embeddings - Generate embeddings for card content",
+    "POST /api/refine - Refine card content with AI",
+    "POST /api/transcribe - Transcribe audio to text",
+    "POST /api/cleanup/expired-sessions - Cleanup expired sessions",
+    "createSession - Server action to create new session",
+    "getOrCreateSession - Server action to get or create session",
+    "createCard - Server action to create card",
+    "updateCard - Server action to update card",
+    "deleteCard - Server action to delete card",
+    "moveCards - Server action to move multiple cards",
+    "createThread - Server action to create comment thread",
+    "addComment - Server action to add comment to thread"
+  ]
+}
